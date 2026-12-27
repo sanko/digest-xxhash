@@ -5,10 +5,10 @@
 | Linux | ARM | ✅ |
 | Linux | RISC-V | ✅ |
 | macOS | Intel | ✅ |
-| macOS | Apple Silicon | ✅ |
+| macOS | Apple Silicon | ❌ |
 | Windows | Intel | ✅ |
 | Windows | ARM | ✅ |
-| DragonFly BSD | Intel | ❌ |
+| DragonFly BSD | Intel | ✅ |
 | FreeBSD | Intel | ✅ |
 | FreeBSD | ARM | ✅ |
 | Haiku | Intel | ✅ |
@@ -16,4 +16,4 @@
 | NetBSD | Intel | ✅ |
 | NetBSD | ARM | ✅ |
 | OpenBSD | Intel | ✅ |
-| OpenBSD | ARM | ✅ |
+| OpenBSD | ARM | ❌ |

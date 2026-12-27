@@ -7,13 +7,13 @@
 ,
 "macOS:Intel": "success"
 ,
-"macOS:Apple Silicon": "success"
+"macOS:Apple Silicon": "failure"
 ,
 "Windows:Intel": "success"
 ,
 "Windows:ARM": "success"
 ,
-"DragonFly_BSD:Intel": "failure"
+"DragonFly_BSD:Intel": "success"
 ,
 "FreeBSD:Intel": "success"
 ,
@@ -29,5 +29,5 @@
 ,
 "OpenBSD:Intel": "success"
 ,
-"OpenBSD:ARM": "success"
+"OpenBSD:ARM": "failure"
 }
